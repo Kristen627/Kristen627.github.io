@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>两轮平衡车｜王慧欣</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<main class="wrap" style="padding-top:34px;">
+
+  <a class="back" href="../index.html">← 返回首页</a>
+
+  <div class="proj-head">
+    <h1>两轮平衡车（控制算法课程项目）</h1>
+    <div class="sub">仿真搭建 / 参数调试 · 2026.09 – 至今</div>
+  </div>
+
+  <div class="proj-block">
+    <h3>项目背景</h3>
+    <p>课程以两轮自平衡小车（WHEELTEC B585 平台，STM32F103RCT6 + MPU6050 + 500 线 GMR 编码器）为载体，按“建模—辨识—整定—仿真—验证”的流程完成平衡控制设计。我主要负责仿真部分。</p>
+  </div>
+
+  <div class="proj-block">
+    <h3>我负责的内容</h3>
+    <ul>
+      <li><b>模型整理</b>：整理左右电机二阶传递函数与车身二阶模型，在 MATLAB/Simulink 中搭建“速度外环—直立环—轮速内环”三环串级 PID 完整仿真模型。</li>
+      <li><b>参数整定与仿真验证</b>：用根轨迹和幅频渐近线整定各环 PID 参数，按串级级差配置各环截止频率，并通过仿真验证阶跃响应与稳定裕度。</li>
+      <li><b>状态空间扩展</b>：建立六状态空间模型，完成能控性分析与状态反馈极点配置，并对比状态反馈与三环串级 PID 的平衡控制效果。</li>
+    </ul>
+  </div>
+
+  <div class="proj-block">
+    <h3>结果</h3>
+    <ul>
+      <li>完成三环串级 PID 的 Simulink 仿真模型与整定报告</li>
+      <li>给出状态反馈与串级 PID 在同一模型上的对比结论</li>
+    </ul>
+    <figure>
+      <img src="../assets/img/balance-1.jpg" alt="Simulink 三环串级 PID 模型" onerror="this.closest('figure').remove()">
+      <figcaption>Simulink 三环串级 PID 模型（待补图）</figcaption>
+    </figure>
+    <figure>
+      <img src="../assets/img/balance-2.jpg" alt="阶跃响应对比" onerror="this.closest('figure').remove()">
+      <figcaption>阶跃响应 / 状态反馈对比曲线（待补图）</figcaption>
+    </figure>
+  </div>
+
+</main>
+
+<footer><div class="wrap">© 2026 王慧欣</div></footer>
+
+</body>
+</html>

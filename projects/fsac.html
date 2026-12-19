@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FSAC 无人驾驶方程式｜王慧欣</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<main class="wrap" style="padding-top:34px;">
+
+  <a class="back" href="../index.html">← 返回首页</a>
+
+  <div class="proj-head">
+    <h1>中国大学生无人驾驶方程式大赛（FSAC）全国三等奖</h1>
+    <div class="sub">重庆大学方程式赛车队无人车组 · 嵌入式软件 / Simulink 程序编写 · 2025.12 – 至今</div>
+  </div>
+
+  <div class="proj-block">
+    <h3>项目背景</h3>
+    <p>FSAC 是大学生方程式系列赛事中的无人驾驶赛项，赛车需在无人操作下完成规则要求的行驶任务。我所在无人车组的 AMI（任务指示器）是车手与无人系统交互、发起任务的入口；RES（遥控急停系统）是安全链路的一部分。队内最终获全国三等奖。</p>
+  </div>
+
+  <div class="proj-block">
+    <h3>我负责的内容</h3>
+    <ul>
+      <li><b>AMI 模块软件与实车调试</b>：在 STM32H743 上定义初始化、待机、任务选中、任务运行、任务完成、故障 6 个状态的状态机，输出状态转移图、优先级表与显示规则表，并先用网页工具搭建验证环境验证状态跳转逻辑。</li>
+      <li><b>AMI 与 VCU 的 CAN 通信</b>：完成任务编号、启动、急停等报文收发，与算法、电气、嵌入式三方对齐故障码、车速、电压等报文格式并形成接口文档。</li>
+      <li><b>触摸屏与状态指示</b>：硬件 I2C 兼容性受限时改用软件模拟 I2C 读取触摸屏坐标，实现任务选择界面；用双色 LED 指示 6 种工作状态。</li>
+      <li><b>RES 遥控急停系统</b>：负责程序与联调，实现急停信号采集与继电器、EBS 制动联动逻辑，完成实车急停链路测试与规则验证。</li>
+    </ul>
+  </div>
+
+  <div class="proj-block">
+    <h3>结果</h3>
+    <ul>
+      <li>团队获 2025–2026 赛季 FSAC 全国三等奖</li>
+      <li>状态机草案 + 优先级表 + 显示规则表 + 接口文档，完成向实车的移植与调试</li>
+    </ul>
+  </div>
+
+  <div class="proj-block">
+    <h3>答辩与佐证材料</h3>
+    <figure>
+      <video controls preload="metadata" src="../assets/材料/FSAC/AMI.mp4"></video>
+      <figcaption>AMI 模块演示：触摸屏任务选择与 6 状态切换</figcaption>
+    </figure>
+    <figure>
+      <video controls preload="metadata" src="../assets/材料/FSAC/RES.mp4"></video>
+      <figcaption>RES（遥控急停系统）联调演示</figcaption>
+    </figure>
+    <figure>
+      <img src="../assets/材料/FSAC/RES程序截图.png" alt="RES 程序截图">
+      <figcaption>RES 程序截图</figcaption>
+    </figure>
+  </div>
+
+</main>
+
+<footer><div class="wrap">© 2026 王慧欣</div></footer>
+
+</body>
+</html>
